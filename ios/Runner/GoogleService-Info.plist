@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>717617144183-8cihhfa93kl1gice7lpu62l7r84fd5p9.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.717617144183-8cihhfa93kl1gice7lpu62l7r84fd5p9</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>717617144183-hcdml3g3he02t0n6toqopdnfr0r47nqp.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyD6L8tLhmH-jxiBp4mJF94FAGusBzRzByY</string>
+	<key>GCM_SENDER_ID</key>
+	<string>717617144183</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.suryadeepsapplication.app</string>
+	<key>PROJECT_ID</key>
+	<string>serenity-123abc</string>
+	<key>STORAGE_BUCKET</key>
+	<string>serenity-123abc.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:717617144183:ios:8535b469bd35bd633d0172</string>
+</dict>
+</plist>

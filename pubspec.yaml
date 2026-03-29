@@ -1,0 +1,68 @@
+name: serenity_space
+description: A new Flutter project.
+version: 1.0.0+1
+environment: 
+  sdk: '>=2.12.0 <3.0.0'
+dependencies: 
+  flutter: 
+    sdk: flutter
+  dialog_flowtter: 0.2.0-nullsafety.0
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.2  
+  google_fonts: ^6.1.0
+  get: ^4.6.6
+  equatable: ^2.0.5
+  intl: ^0.18.0
+  url_launcher: ^6.0.20
+  liquid_swipe: ^3.1.0
+  flutter_riverpod: ^2.4.9
+  connectivity_plus: ^5.0.2
+  smooth_page_indicator: ^1.1.0
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.9
+  firebase_core: ^2.4.0
+  firebase_auth: ^4.17.4
+  flutter_otp_text_field: ^1.1.1
+  shared_preferences: ^2.2.2
+  flutter_localizations:
+    sdk: flutter
+  email_validator: ^2.1.17
+  google_sign_in: ^6.2.1
+  line_awesome_flutter: ^2.0.0
+  cloud_firestore: ^4.15.5
+  youtube_player_flutter: ^9.0.0
+
+  
+  
+dev_dependencies: 
+  flutter_test: 
+    sdk: flutter
+  flutter_lints: ^1.0.0
+flutter: 
+  uses-material-design: true
+  assets: 
+    - assets/
+    - assets/images/
+    - assets/dialog_flow_auth.json
+  fonts: 
+    - family: Libre Baskerville
+      fonts: 
+        - asset: assets/fonts/LibreBaskervilleBold.ttf
+          weight: 700
+        - asset: assets/fonts/LibreBaskervilleRegular.ttf
+          weight: 400
+    - family: Roboto
+      fonts: 
+        - asset: assets/fonts/RobotoRomanBold.ttf
+          weight: 700
+        - asset: assets/fonts/RobotoRomanRegular.ttf
+          weight: 400
+        - asset: assets/fonts/RobotoRomanLight.ttf
+          weight: 300
+    - family: Petrona
+      fonts: 
+        - asset: assets/fonts/PetronaItalicRegular.ttf
+          weight: 400
